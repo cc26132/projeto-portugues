@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+    <html lang="pt-br">
+
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Projeto 1 Português</title>
+            <link href='https://fonts.googleapis.com/css?family=Alice' rel='stylesheet'>
+            <link href='https://fonts.googleapis.com/css?family=Kumbh Sans' rel='stylesheet'>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+            <style>
+                body {
+                    margin: 0;
+                    padding: 0;
+                    background-color: rgb(248, 237, 214)
+                }
+                header {
+                    background-image: url(imagens/cabecalho.png); 
+                    background-size: cover;        
+                    background-position: center;   
+                    background-repeat: no-repeat;  
+                    height: 350px;
+                }
+                #cabecalho {
+                    position: absolute;
+                    top: 80px;
+                    left: 100px;
+                    width: 1300px;
+                    color: rgb(248, 237, 214);
+                    font-size: 55px;
+                    font-family: 'Alice', serif;
+                    text-align: top-center;
+                }
+                #bloco1 img{
+                    width: 300px;
+                    float: left;
+                    margin-right: 15px;
+                    margin-left: 100px; ;
+                }
+                #destaque {
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', serif;
+                    text-align: justify;
+                    width: 1500px;
+                    color: rgb(120, 55, 25);
+                }
+                #bloco1 {
+                    display: flex;
+                    align-items: center;
+                }
+                #bloco2 {
+                    margin-top: 40px;
+                    padding: 40px;
+                    margin-bottom: -50px;
+                    background-color: rgb(120, 55, 25);
+                }
+                #bloco2 div{
+                    display: flex;
+                    align-items: row;
+                }
+                #bloco2 h1 {
+                    font-size: 45px;
+                    font-family: 'Alice', serif;
+                    text-align: center;
+                    text-decoration: 2px underline rgb(248, 237, 214);
+                    color: rgb(248, 237, 214);
+                    top: 20px;
+                }
+                #bloco2 p {
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', sans-serif;
+                    text-align: left;
+                    text-indent: 50px;
+                    width: 1700px;
+                    float: left;
+                    color: rgb(248, 237, 214);
+                    padding-top: 0px;
+                    padding-bottom: 0px;
+                    margin-bottom: -70px;
+                }
+                #bloco2 img{
+                    width: 400px;
+                    margin-left: 100px;
+                    margin-top: -130px;
+                }
+                #bloco3{
+                    background: linear-gradient(to bottom, rgb(120,55,25),rgb(69, 34, 22));
+                    margin: 0%;
+                }
+                #bloco3 h1 {
+                    font-size: 40px;
+                    font-family: 'Alice', serif;
+                    text-align: center;
+                    text-decoration: 2px underline rgb(248, 237, 214);
+                    color: rgb(248, 237, 214);
+                    padding-top: -20px;
+                    padding-bottom: 100px;
+                    margin: 0%;
+                }
+                #texto1 {
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', sans-serif;
+                    text-indent: 50px;
+                    text-align: right;
+                    width: 1400px;
+                    padding-left: 40px;
+                    margin-top: -50px;
+                    color: rgb(248, 237, 214);
+                }
+                #bloco3 img{
+                    border-radius: 30px;
+                    width: 500px;
+                    margin-left: 80px;
+                    margin-top: -60px;
+                }
+                #a{
+                    display: flex;
+                    align-items: row;
+                    padding-bottom: 30px;
+                }
+                #b{
+                    display: flex;
+                    align-items: row;
+                }
+                #b img{
+                    width: 500px;
+                    margin-left: 100px;
+                    margin-top: -200px;
+                    margin-bottom: 50px;
+                }
+                #b p{
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', sans-serif;
+                    text-indent: 50px;
+                    text-align: left;
+                    width: 1400px;
+                    padding-left: 70px;
+                    color: rgb(248, 237, 214);
+                    margin-top: 30px;
+                }
+                #c{
+                    padding-top: 0px;
+                }
+                #bloco4 {
+                    padding: 40px;
+                }
+                #bloco4 h1{
+                    font-size: 40px;
+                    font-family: 'Alice', serif;
+                    text-align: center;
+                    text-decoration: 2px underline rgb(120, 55, 25);
+                    color: rgb(120, 55, 25);
+                    padding-top: 10px;
+                }
+                #bloco4 p{
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', serif;
+                    text-align: justify;
+                    text-indent: 50px;
+                    color: rgb(120, 55, 25);
+                }
+                #bloco5 {
+                    background-color: rgb(120, 55, 25);
+                    height: 400px;
+                    margin-top: 0px;
+                }
+                #bloco5 img{
+                    padding-left: 480px;
+                    width: 500px;
+                    margin-top: 00px;
+                    margin-left: -500px;
+                    float: left;
+                }
+                #bloco5 h3{
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', serif;
+                    text-align: right;
+                    color: rgb(248, 237, 214);
+                    padding-top: 100px;
+                    padding-right: 40px;
+                    width: 2000px;
+                }
+                #bloco6 {
+                    padding: 20px;
+                }
+                #bloco6 h1{
+                    font-size: 40px;
+                    font-family: 'Alice', serif;
+                    text-align: left;
+                    text-decoration: 2px underline rgb(120, 55, 25);
+                    color: rgb(120, 55, 25);
+                    padding-top: 10px; 
+                }
+                #bloco6 ul{
+                    font-size: 25px;
+                    font-family: 'Kumbh Sans', serif;
+                    text-align: justify;
+                    text-indent: 50px;
+                    color: rgb(120, 55, 25);
+                }
+                #bloco7 {
+                    background-color: rgb(69, 34, 22);
+                    margin: 0%;
+                }
+                #bloco7 p{
+                    font-size: 20px;
+                    font-family: 'Kumbh Sans', serif;
+                    text-align: center;
+                    color: rgb(248, 237, 214);
+                    padding: 20px;
+                }   
+            </style>
+        </head>
+
+        <body>
+            <header>
+                <div>
+                    <h1 id="cabecalho"><b>Você sabia que uma cantora brasileira está concorrendo a "álbum do ano" no Grammy Latino?</b></h1>
+                </div>
+            </header>
+            <main>
+                <div id="bloco1">
+                    <img src="https://pngfre.com/wp-content/uploads/cashew-31-768x601.png" alt="Imagem">
+                    <h3 id="destaque"><b>Liniker Campos—cantora, compositora, atriz e artista visual—está atualmente concorrendo ao prêmio de "álbum do ano" no Grammy Latino, uma premiação internacional organizada pela Academia Latina da Gravação que celebra a excelência na música latina.</b></h3>
+                </div>
+                <div id="bloco2">
+                    <h1><b>Quem é Liniker?</b></h1>
+                    <div>
+                        <p>Liniker, nascida em Araraquara, interior de São Paulo, destaca-se como uma das principais vozes da música popular brasileira contemporânea. Com sua trajetória marcada pela autenticidade, a cantora e compositora alcançou projeção nacional e internacional ao trazer temas sociais relevantes para suas canções, unindo sonoridades do samba, soul, MPB e influências da música negra mundial. Seu estilo inconfundível e presença de palco potente conquistaram diferentes públicos desde o início de sua carreira. Além da música, Liniker também se destacou como atriz, tendo participado da série "Manhãs de Setembro", na qual interpreta a protagonista Cassandra, papel que lhe rendeu elogios da crítica e ampliou ainda mais seu alcance na cultura pop brasileira.</p>
+                        <img src="imagens/quemeh.png" alt="Imagem">
+                    </div>
+                </div>
+                <div id="bloco3">
+                    <h1><br><b>Discografia e premiações</b></h1>
+                    <div id="a">
+                        <img src="https://tse1.mm.bing.net/th/id/OIP.TPMnMRSuv0eTmpDltboRTwHaHa?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Imagem">
+                        <div id="texto1">
+                            <p>Liniker e os Caramelows, formada em 2015, trouxe uma fusão de black music e soul para uma linguagem contemporânea brasileira. O espetáculo musical "Liniker" é conhecido por seus arranjos que incluem guitarra funkeada, baixo e bateria swingada, e é intencionalmente criado para fazer o público dançar e cantar juntos.<br></p>
+                            <p>A discografia de Liniker inclui álbuns como "Remonta" e "Brechoque", com canções que refletem as relações e o amor como temas centrais. Liniker é uma artista que tem se destacado no cenário musical brasileiro, conquistando o público com suas composições autorais em português.</p>
+                        </div>
+                    </div>
+                    <div id="b">
+                        <div id="texto2">
+                            <p id="c">A cantora Liniker, 30 anos, foi a artista brasileira mais premiada na 26ª edição do Grammy Latino, com 3 estatuetas; venceu as categorias de Melhor Álbum de Pop Contemporâneo em Língua Portuguesa (por “Caju”), Melhor Interpretação Urbana em Língua Portuguesa (por “Caju”) e Melhor Canção em Língua Portuguesa (por “Veludo Marrom”).</p>
+                            <p>Liniker liderou a edição de 2024 com onze nomeações, incluindo três de suas músicas concorrendo na categoria MPB do Ano . Ela venceu em quatro categorias, consolidando-se como destaque da noite: Capa do Ano, MPB do Ano, Álbum do Ano e Artista do Ano. Além disso, algumas de suas músicas participaram de outras categorias como Pop do Ano e Samba/Pagode do Ano, mostrando a diversidade artística do álbum "Caju".</p>               
+                        </div>
+                        <img src="imagens/premiações.png" alt="Imagem">
+                    </div>
+                </div>
+                <div id="bloco4">
+                    <div class="card">
+                        <h1><b>Grammy Latino</b></h1>
+                        <p><b>O Latin Grammy Awards, conhecido em português como Grammy Latino, é uma premiação internacional criada para reconhecer e celebrar a excelência da música latina em todo o mundo. Organizado pela Academia Latina da Gravação, o evento homenageia artistas, compositores, produtores e profissionais da indústria musical em diversos gêneros, como pop, rock, sertanejo, samba, reggaeton e música regional. Realizado anualmente desde o ano 2000, o Grammy Latino destaca a diversidade cultural e a riqueza sonora dos países de língua espanhola e portuguesa, especialmente da América Latina, Espanha e Portugal. Além de premiar talentos consagrados e revelar novos artistas, a cerimônia também conta com apresentações ao vivo e grande repercussão internacional, tornando-se uma das mais importantes celebrações da música latina.</b></p>
+                    </div>
+                    <div class="card">
+                        <h1><b>Álbum do Ano</b></h1>
+                        <p><b>A categoria Álbum do Ano do Latin Grammy Awards é uma das mais importantes e prestigiadas da premiação, reconhecendo o melhor álbum lançado durante o período de elegibilidade. Esse prêmio homenageia não apenas o artista principal, mas também produtores, engenheiros de som e compositores envolvidos na criação da obra, destacando a excelência artística e técnica da música latina. Para concorrer, o álbum deve conter, em sua maioria, músicas inéditas e ser gravado em espanhol ou português, refletindo a diversidade cultural e sonora da América Latina, Espanha e Portugal. Considerada a principal honraria da noite, a categoria celebra trabalhos que se destacam por sua qualidade, inovação e impacto cultural, consagrando artistas e álbuns que marcam a história da música.</b></p>
+                    </div>
+                    <div class="card">
+                        <h1><b>Importância</b></h1>
+                        <p><b>A importância do Latin Grammy Awards para o Brasil é grande, pois amplia a visibilidade internacional da música brasileira e valoriza a diversidade cultural do país. Ao destacar artistas nacionais, a premiação fortalece a indústria e ajuda gêneros como MPB, samba e pop a alcançarem novos públicos ao redor do mundo.</b></p>
+                        <p><b>Nesse cenário, o reconhecimento de Liniker ganha ainda mais peso. Mulher trans e negra, ela enfrentou preconceitos e barreiras para conquistar espaço, mas hoje acumula importantes conquistas, como prêmios no Grammy Latino e no Prêmio Multishow de Música Brasileira. Mesmo assim, muitas vezes é mais valorizada no exterior do que no próprio Brasil, o que revela uma contradição preocupante: enquanto artistas brasileiros recebem destaque internacional, ainda enfrentam resistência e menor reconhecimento dentro do seu próprio país.</b></p>
+                    </div>
+                </div>
+                <div id="bloco5">
+                    <div>
+                    <a href="#">
+                        <img src="https://static.vecteezy.com/system/resources/previews/025/027/978/original/black-cellphone-screen-mockup-transparent-generative-ai-free-png.png">
+                    </a>
+                    </div>
+                    <h3><b>Como material secundário para a cobertura completa à nossa estrela Liniker, produzimos um vídeo curto para atingir um público mais amplo e jovem (o público potencial) a fim de trasmitir a importância do Grammy Latino para os brasileiros, o principal objetivo é impulsionar a visibilidade e o reconhecimento da cantora Liniker e seu impacto na cena musical brasileira, além de sua história inspiradora e cheia de sucesso apesar das dificuldades.<br><br>CLIQUE NA IMAGEM AO LADO PARA ACESSAR O VÍDEO...</b></h3>
+                </div>
+                <div id="bloco6">
+                    <h1><b>Cronograma do Grammy Latino</b></h1>
+                    <ul>
+                        <br><li><b>1 de abril: Abertura oficial da Rodada Única de Inscrições Online.</b></li>
+                        <li><b>31 de maio: Prazo final para inscrições.</b></li>
+                        <li><b>3 de junho: Data final para entrega de produtos físicos.</b></li>
+                        <li><b>27 de julho: Ínicio da primeira rodada de votação online.</b></li>
+                        <li><b>10 de agosto: Encerramento da votação que define os indicados.</b></li>
+                        <li><b>12 de novembro: Cerimônia de entrega dos prêmios.</b></li>
+                    </ul>
+                </div>
+            </main>
+            <footer id="bloco7">
+                <p>Projeto 1 - Língua Portuguesa<br>09/04/2026 - 16/04/2026<br>EQUIPE: Aline Soares de Abreu (26301), Giulia Evelin Bezerra da Silva (26132), Lívia Ayumi Cantarani Takahata (26144), Sofia de Oliveira Cabral (26156).<br>TURMA: 1o Informática<br>Colégio Técnico de Campinas - UNICAMP</p>
+            </footer>
+        </body>
+         
+    </html>
